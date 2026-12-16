@@ -14,7 +14,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from mbpp_reward import extract_code, generate, make_prompt, run_tests
 
 CHECKPOINT = os.getenv("CHECKPOINT") or (
-    "mbpp-coder-grpo" if os.path.isdir("mbpp-coder-grpo") else "<hf-user>/qwen2.5-coder-0.5b-mbpp-grpo"
+    "mbpp-coder-grpo" if os.path.isdir("mbpp-coder-grpo") else "codev9/qwen2.5-coder-0.5b-mbpp-grpo"
 )
 
 _device = "cuda" if torch.cuda.is_available() else "cpu"

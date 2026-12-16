@@ -113,7 +113,7 @@ Partial failure: it forgets to filter out non-positive numbers, so 2 of 3 tests 
 ## 5 · Demo
 
 - 🎬 Demo video (1 min): `<link to the demo video>`
-- 🤗 Model: `https://huggingface.co/<hf-user>/qwen2.5-coder-0.5b-mbpp-grpo`
+- 🤗 Model: https://huggingface.co/codev9/qwen2.5-coder-0.5b-mbpp-grpo
 
 ## 6 · How to run
 
@@ -127,7 +127,7 @@ pip install -r requirements.txt  # GPU: install the CUDA build of torch first
 **Web app**: loads `mbpp-coder-grpo/` if present, otherwise the Hub checkpoint:
 
 ```bash
-set CHECKPOINT=<hf-user>/qwen2.5-coder-0.5b-mbpp-grpo   # Linux/macOS: export CHECKPOINT=...
+set CHECKPOINT=codev9/qwen2.5-coder-0.5b-mbpp-grpo   # Linux/macOS: export CHECKPOINT=...
 python webapp.py                                        # -> http://127.0.0.1:7860
 ```
 
