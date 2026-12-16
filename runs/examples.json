@@ -1,0 +1,37 @@
+[
+  {
+    "task_id": 284,
+    "task": "Write a function to check whether all items of a list are equal to a given string.",
+    "reward_before": 1.0,
+    "reward_after": 1.0,
+    "generated_code": "def check_element(lst, element):\n    # Check if all elements in the list are equal to the given element\n    return all(x == element for x in lst)"
+  },
+  {
+    "task_id": 327,
+    "task": "Write a function to print check if the triangle is isosceles or not.",
+    "reward_before": 1.0,
+    "reward_after": 1.0,
+    "generated_code": "def check_isosceles(a, b, c):\n    # Check if any two sides are equal\n    if a == b or b == c or a == c:\n        return True\n    else:\n        return False"
+  },
+  {
+    "task_id": 37,
+    "task": "Write a function to sort a given mixed list of integers and strings.",
+    "reward_before": 0.0,
+    "reward_after": 1.0,
+    "generated_code": "def sort_mixed_list(mixed_list):\n    # Sort the list first by converting all elements to strings and then to integers\n    sorted_list = sorted(mixed_list, key=lambda x: (str(x), x))\n    return sorted_list"
+  },
+  {
+    "task_id": 314,
+    "task": "Write a function to find out the maximum sum such that no two chosen numbers are adjacent for the given rectangular grid of dimension 2 x n.",
+    "reward_before": 0.0,
+    "reward_after": 0.0,
+    "generated_code": "def max_sum_rectangular_grid(grid, n):\n    # Initialize the maximum sum to 0\n    max_sum = 0\n    # Iterate through each row in the grid\n    for i in range(n):\n        # Initialize the current sum to 0\n        current_sum = 0\n        # Iterate through each element in the current row\n        for j in range(i + 1, n):\n            # Add the current element to the current sum\n            current_sum += grid[i][j]\n            # Update the maximum sum if the current sum is greater\n            max_sum = max(max_sum, current_sum)\n    return max_sum"
+  },
+  {
+    "task_id": 340,
+    "task": "Write a python function to find the sum of the three lowest positive numbers from a given list of numbers.",
+    "reward_before": 0.6666666666666666,
+    "reward_after": 0.6666666666666666,
+    "generated_code": "def sum_three_smallest_nums(numbers):\n    # Sort the list in ascending order\n    sorted_numbers = sorted(numbers)\n    # Initialize the sum to 0\n    total_sum = 0\n    # Iterate through the sorted list to find the first three smallest numbers\n    for num in sorted_numbers[:3]:\n        total_sum += num\n    return total_sum"
+  }
+]
