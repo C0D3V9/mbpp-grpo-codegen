@@ -112,7 +112,7 @@ Partial failure: it forgets to filter out non-positive numbers, so 2 of 3 tests 
 
 ## 5 · Demo
 
-- 🎬 Demo video (1 min): `<link to the demo video>`
+- 🎬 Demo video (1 min): [docs/demo.mp4](docs/demo.mp4): three tasks typed in the app, code generated, unit tests run (2/2 passed each)
 - 🤗 Model: https://huggingface.co/codev9/qwen2.5-coder-0.5b-mbpp-grpo
 
 ## 6 · How to run
